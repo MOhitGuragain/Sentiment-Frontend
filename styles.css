@@ -1,0 +1,150 @@
+body {
+  background: linear-gradient(135deg, #09ed51 0%, #222c9b 100%);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+  padding: 30px;
+  background: #68e487;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  margin-top: 10px;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #6e746f;
+  resize: none;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+button {
+  margin: 8px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+#result.show {
+  opacity: 1;
+}
+
+.positive {
+  color: #28a745;
+}
+.negative {
+  color: #dc3545;
+}
+
+#suggestionsBox {
+  margin-top: 30px;
+  text-align: left;
+  background-color: #e9ec24;
+  padding: 15px;
+  border-radius: 10px;
+  display: none;
+}
+
+#suggestionsBox h3 {
+  margin-top: 0;
+}
+
+#suggestionsBox ul {
+  padding-left: 20px;
+}
+
+#suggestionsBox li {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.cards-container {
+  margin-top: 30px;
+  text-align: left;
+  background-color: #fdfdc4;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 220px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h4 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.card a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+}

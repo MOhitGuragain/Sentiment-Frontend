@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NAM Restaurant Sentiment Analyzer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>🍽️ NAM Restaurant Review Analyzer</h1>
+    <p>Enter your review and we'll tell you the sentiment:</p>
+    
+    <textarea id="reviewInput" placeholder="Type your restaurant review here..."></textarea>
+    
+    <div class="buttons">
+      <button onclick="analyzeSentiment()">Analyze</button>
+      <button onclick="fillExample()">Try Example</button>
+    </div>
+
+    <div id="result"></div>
+
+    <div id="suggestionsBox" class="cards-container">
+  <h3>🍴 Based on your review, you might also like:</h3>
+  <div id="suggestionsCards" class="card-grid"></div>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
